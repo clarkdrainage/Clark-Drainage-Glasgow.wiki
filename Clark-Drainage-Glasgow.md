@@ -23,14 +23,14 @@ For urgent assistance. Call Clark Drainage Glasgow today on 0141 280 3431 for a 
 
 A few of the services we offer:
 
-Drain Unblocking - Things blocking the path are a common situation that any technician will have to deal with, but we can easily make short work of these using our amazing pressurised water jet equipment. They are not only quick, but they leave your piping in optimum condition.
+* Drain Unblocking - Things blocking the path are a common situation that any technician will have to deal with, but we can easily make short work of these using our amazing pressurised water jet equipment. They are not only quick, but they leave your piping in optimum condition.
 
-Drain Inspections - Our teams of technicians will carry out a zero cost survey before every single job to provide full transparency. We understand that water drainage systems may be strange and wish to help keep you completely in the know and aware of what's going on through the entire procedure.
+* Drain Inspections - Our teams of technicians will carry out a zero cost survey before every single job to provide full transparency. We understand that water drainage systems may be strange and wish to help keep you completely in the know and aware of what's going on through the entire procedure.
 
-CCTV Drain Survey - Because of the nature of drainage systems, occasionally you discover a problem that you simply cannot identify without getting up close and personal. Luckily for your property, we are able to utilise our High Definition CCTV survey equipment to take an indepth look without the need to dig apart your lawn!
+* CCTV Drain Survey - Because of the nature of drainage systems, occasionally you discover a problem that you simply cannot identify without getting up close and personal. Luckily for your property, we are able to utilise our High Definition CCTV survey equipment to take an indepth look without the need to dig apart your lawn!
 
-Drain Repairs - Even the highest quality drainage system will fail eventually. If a part of your setup has cracked or collapsed, our technicians are ready to perform the repairs necessary to get everything back to peak condition, from part substitution to complete rebuilds.
+* Drain Repairs - Even the highest quality drainage system will fail eventually. If a part of your setup has cracked or collapsed, our technicians are ready to perform the repairs necessary to get everything back to peak condition, from part substitution to complete rebuilds.
 
-24 hour Emergency Drainage & Sewer Services - We make sure we have technicians all set to go each and every day, including national holidays, and have been able to achieve a typical response period of 1-2 hours, often achieving an even faster time because we prioritise urgent situations.
+* 24 hour Emergency Drainage & Sewer Services - We make sure we have technicians all set to go each and every day, including national holidays, and have been able to achieve a typical response period of 1-2 hours, often achieving an even faster time because we prioritise urgent situations.
 
 For urgent assistance. Call Clark Drainage Glasgow today on 0141 280 3431 for a FREE Survey or advice. Emergency 24 hour call out service available.
